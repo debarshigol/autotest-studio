@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/2261268/Downloads/**)",
+      "PowerShell(python --version)",
+      "PowerShell(pip --version)"
+    ]
+  }
+}
